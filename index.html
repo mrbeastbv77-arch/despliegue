@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVA Studio — Agencia Creativa Digital</title>
+  <meta name="description" content="NOVA Studio es una agencia creativa digital que transforma ideas en experiencias digitales inolvidables. Diseño, desarrollo y estrategia digital.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Animated background -->
+  <div class="bg-orbs" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">◆</span>
+        <span class="logo-text">NOVA</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+        <li><a href="#servicios" class="nav-link">Servicios</a></li>
+        <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
+        <li><a href="#equipo" class="nav-link">Equipo</a></li>
+        <li><a href="#contacto" class="nav-link">Contacto</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú de navegación">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="inicio">
+    <div class="hero-content">
+      <div class="hero-badge animate-on-scroll">
+        <span class="badge-dot"></span>
+        Disponibles para nuevos proyectos
+      </div>
+      <h1 class="hero-title animate-on-scroll">
+        Creamos experiencias
+        <span class="gradient-text">digitales</span>
+        que inspiran
+      </h1>
+      <p class="hero-subtitle animate-on-scroll">
+        Somos un estudio creativo que fusiona diseño, tecnología y estrategia 
+        para construir productos digitales que marcan la diferencia.
+      </p>
+      <div class="hero-actions animate-on-scroll">
+        <a href="#proyectos" class="btn btn-primary" id="heroCtaPrimary">
+          Ver proyectos
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#contacto" class="btn btn-secondary" id="heroCtaSecondary">Hablemos</a>
+      </div>
+      <div class="hero-stats animate-on-scroll">
+        <div class="stat">
+          <span class="stat-number" data-target="150">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Proyectos</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-target="98">0</span><span class="stat-plus">%</span>
+          <span class="stat-label">Clientes felices</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-target="12">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Años de exp.</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual animate-on-scroll">
+      <div class="hero-card-stack">
+        <div class="floating-card card-1">
+          <div class="card-icon">🎨</div>
+          <span>Diseño UI/UX</span>
+        </div>
+        <div class="floating-card card-2">
+          <div class="card-icon">⚡</div>
+          <span>Desarrollo Web</span>
+        </div>
+        <div class="floating-card card-3">
+          <div class="card-icon">📱</div>
+          <span>Apps Móviles</span>
+        </div>
+        <div class="hero-main-visual">
+          <div class="visual-grid">
+            <div class="grid-item gi-1"></div>
+            <div class="grid-item gi-2"></div>
+            <div class="grid-item gi-3"></div>
+            <div class="grid-item gi-4"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services" id="servicios">
+    <div class="section-container">
+      <div class="section-header animate-on-scroll">
+        <span class="section-tag">Servicios</span>
+        <h2 class="section-title">Todo lo que necesitas para <span class="gradient-text">brillar</span> en digital</h2>
+        <p class="section-desc">Ofrecemos soluciones integrales que impulsan tu presencia digital al siguiente nivel.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card animate-on-scroll" id="serviceDesign">
+          <div class="service-icon-wrap">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+          </div>
+          <h3 class="service-title">Diseño UI/UX</h3>
+          <p class="service-desc">Interfaces intuitivas y atractivas que cautivan a tus usuarios desde el primer momento.</p>
+          <div class="service-tags">
+            <span class="tag">Figma</span>
+            <span class="tag">Prototipado</span>
+            <span class="tag">Research</span>
+          </div>
+        </div>
+        <div class="service-card animate-on-scroll" id="serviceDev">
+          <div class="service-icon-wrap">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+          </div>
+          <h3 class="service-title">Desarrollo Web</h3>
+          <p class="service-desc">Sitios web rápidos, modernos y escalables construidos con las mejores tecnologías.</p>
+          <div class="service-tags">
+            <span class="tag">React</span>
+            <span class="tag">Next.js</span>
+            <span class="tag">Node.js</span>
+          </div>
+        </div>
+        <div class="service-card animate-on-scroll" id="serviceMobile">
+          <div class="service-icon-wrap">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+            </div>
+          </div>
+          <h3 class="service-title">Apps Móviles</h3>
+          <p class="service-desc">Aplicaciones nativas y multiplataforma que ofrecen experiencias fluidas en cualquier dispositivo.</p>
+          <div class="service-tags">
+            <span class="tag">Flutter</span>
+            <span class="tag">React Native</span>
+            <span class="tag">iOS/Android</span>
+          </div>
+        </div>
+        <div class="service-card animate-on-scroll" id="serviceStrategy">
+          <div class="service-icon-wrap">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+            </div>
+          </div>
+          <h3 class="service-title">Estrategia Digital</h3>
+          <p class="service-desc">Estrategias basadas en datos que maximizan tu impacto y retorno de inversión.</p>
+          <div class="service-tags">
+            <span class="tag">SEO</span>
+            <span class="tag">Analytics</span>
+            <span class="tag">Growth</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects" id="proyectos">
+    <div class="section-container">
+      <div class="section-header animate-on-scroll">
+        <span class="section-tag">Proyectos</span>
+        <h2 class="section-title">Trabajos que nos <span class="gradient-text">enorgullecen</span></h2>
+        <p class="section-desc">Una selección de nuestros proyectos más recientes y destacados.</p>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card project-large animate-on-scroll" id="project1">
+          <div class="project-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+            <div class="project-mockup">
+              <div class="mockup-bar">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="mockup-content">
+                <div class="mockup-sidebar"></div>
+                <div class="mockup-main">
+                  <div class="mockup-line w-60"></div>
+                  <div class="mockup-line w-80"></div>
+                  <div class="mockup-line w-40"></div>
+                  <div class="mockup-blocks">
+                    <div class="mockup-block"></div>
+                    <div class="mockup-block"></div>
+                    <div class="mockup-block"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-category">Web App</span>
+            <h3 class="project-title">FinTrack Dashboard</h3>
+            <p class="project-desc">Panel de control financiero con visualización de datos en tiempo real y análisis predictivo.</p>
+          </div>
+        </div>
+        <div class="project-card animate-on-scroll" id="project2">
+          <div class="project-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+            <div class="project-mockup mockup-mobile">
+              <div class="mockup-bar mobile-bar">
+                <span class="mobile-notch"></span>
+              </div>
+              <div class="mockup-content mobile-content">
+                <div class="mockup-circle"></div>
+                <div class="mockup-line w-60 centered"></div>
+                <div class="mockup-line w-40 centered"></div>
+                <div class="mockup-cards-row">
+                  <div class="mockup-mini-card"></div>
+                  <div class="mockup-mini-card"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-category">App Móvil</span>
+            <h3 class="project-title">Bloom Health</h3>
+            <p class="project-desc">App de bienestar y salud mental con seguimiento personalizado.</p>
+          </div>
+        </div>
+        <div class="project-card animate-on-scroll" id="project3">
+          <div class="project-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+            <div class="project-mockup">
+              <div class="mockup-bar">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="mockup-content">
+                <div class="mockup-hero-block"></div>
+                <div class="mockup-line w-80 centered"></div>
+                <div class="mockup-line w-60 centered"></div>
+                <div class="mockup-grid-3">
+                  <div class="mockup-block"></div>
+                  <div class="mockup-block"></div>
+                  <div class="mockup-block"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-category">E-Commerce</span>
+            <h3 class="project-title">Luxe Market</h3>
+            <p class="project-desc">Tienda online premium con experiencia de compra inmersiva.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Section -->
+  <section class="team" id="equipo">
+    <div class="section-container">
+      <div class="section-header animate-on-scroll">
+        <span class="section-tag">Equipo</span>
+        <h2 class="section-title">Las mentes detrás de <span class="gradient-text">NOVA</span></h2>
+        <p class="section-desc">Un equipo apasionado por crear lo extraordinario.</p>
+      </div>
+      <div class="team-grid">
+        <div class="team-card animate-on-scroll" id="teamMember1">
+          <div class="team-avatar" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+            <span class="avatar-initials">SC</span>
+          </div>
+          <h3 class="team-name">Sofía Castillo</h3>
+          <span class="team-role">CEO & Fundadora</span>
+          <p class="team-bio">Visionaria digital con +15 años creando marcas que dejan huella.</p>
+          <div class="team-socials">
+            <a href="#" class="social-link" aria-label="LinkedIn de Sofía">in</a>
+            <a href="#" class="social-link" aria-label="Twitter de Sofía">𝕏</a>
+          </div>
+        </div>
+        <div class="team-card animate-on-scroll" id="teamMember2">
+          <div class="team-avatar" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+            <span class="avatar-initials">MR</span>
+          </div>
+          <h3 class="team-name">Mateo Rivera</h3>
+          <span class="team-role">Director Creativo</span>
+          <p class="team-bio">Artista digital obsesionado con cada pixel y cada interacción.</p>
+          <div class="team-socials">
+            <a href="#" class="social-link" aria-label="LinkedIn de Mateo">in</a>
+            <a href="#" class="social-link" aria-label="Dribbble de Mateo">◉</a>
+          </div>
+        </div>
+        <div class="team-card animate-on-scroll" id="teamMember3">
+          <div class="team-avatar" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">
+            <span class="avatar-initials">VL</span>
+          </div>
+          <h3 class="team-name">Valentina López</h3>
+          <span class="team-role">Lead Developer</span>
+          <p class="team-bio">Arquitecta de código que convierte diseños imposibles en realidad.</p>
+          <div class="team-socials">
+            <a href="#" class="social-link" aria-label="GitHub de Valentina">◈</a>
+            <a href="#" class="social-link" aria-label="LinkedIn de Valentina">in</a>
+          </div>
+        </div>
+        <div class="team-card animate-on-scroll" id="teamMember4">
+          <div class="team-avatar" style="background: linear-gradient(135deg, #a8edea, #fed6e3);">
+            <span class="avatar-initials">DM</span>
+          </div>
+          <h3 class="team-name">Daniel Mora</h3>
+          <span class="team-role">Estratega Digital</span>
+          <p class="team-bio">Mago de los datos que transforma números en historias de éxito.</p>
+          <div class="team-socials">
+            <a href="#" class="social-link" aria-label="LinkedIn de Daniel">in</a>
+            <a href="#" class="social-link" aria-label="Twitter de Daniel">𝕏</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contacto">
+    <div class="section-container">
+      <div class="contact-wrapper">
+        <div class="contact-info animate-on-scroll">
+          <span class="section-tag">Contacto</span>
+          <h2 class="section-title">¿Tienes un proyecto en mente? <span class="gradient-text">Hablemos</span></h2>
+          <p class="section-desc">Estamos listos para transformar tu visión en una experiencia digital excepcional.</p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <span class="contact-item-label">Email</span>
+                <span class="contact-item-value">hola@novastudio.com</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <span class="contact-item-label">Ubicación</span>
+                <span class="contact-item-value">Ciudad de México, MX</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form animate-on-scroll" id="contactForm">
+          <div class="form-group">
+            <label for="contactName" class="form-label">Nombre</label>
+            <input type="text" id="contactName" class="form-input" placeholder="Tu nombre completo" required>
+          </div>
+          <div class="form-group">
+            <label for="contactEmail" class="form-label">Email</label>
+            <input type="email" id="contactEmail" class="form-input" placeholder="tu@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="contactMessage" class="form-label">Mensaje</label>
+            <textarea id="contactMessage" class="form-input form-textarea" placeholder="Cuéntanos sobre tu proyecto..." rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="contactSubmit">
+            Enviar mensaje
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="section-container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo">
+            <span class="logo-icon">◆</span>
+            <span class="logo-text">NOVA</span>
+          </a>
+          <p class="footer-tagline">Transformando ideas en experiencias digitales extraordinarias.</p>
+        </div>
+        <div class="footer-links-group">
+          <h4 class="footer-heading">Navegación</h4>
+          <ul class="footer-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h4 class="footer-heading">Síguenos</h4>
+          <ul class="footer-links">
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">LinkedIn</a></li>
+            <li><a href="#">Twitter / X</a></li>
+            <li><a href="#">Dribbble</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 NOVA Studio. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
